@@ -1,0 +1,9 @@
+version: 1.0
+project: yt-script-stefan-boltzmann-law
+sections:
+  - introduction
+  - theory-blackbody
+  - stefan-boltzmann-law
+  - engineering-emissivity
+  - astronomical-application
+  - summary
