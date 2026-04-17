@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <title>ステファン＝ボルツマンの法則 〜熱を見る目が宇宙に繋がる〜</title>
+
+  <link rel="stylesheet" href="node_modules/reveal.js/dist/reset.css">
+  <link rel="stylesheet" href="node_modules/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="node_modules/reveal.js/dist/theme/sky.css">
+  <link rel="stylesheet" href="styles/custom-style.css">
+</head>
+
+<body>
+  <div class="reveal">
+    <div class="slides">
+      <section data-markdown data-separator="^---$" data-separator-vertical="^--$">
+        <textarea data-template>
+
+<!-- ============================================ -->
+<!-- タイトル                                       -->
+<!-- ============================================ -->
+
+### サーモグラフィはどのように温度を測るのか？
+#### 〜熱放射とステファン=ボルツマンの法則〜
+
+<img src="assets/images/title.png">
+
+---
+
+### 今日話すこと
+
+<div class="simple-box">
+
+* サーモグラフィーが「触れずに温度を測れる」のはなぜ？
+* すべての物体は見えない光を放っている (**熱放射**)
+* **ステファン＝ボルツマンの法則** $E = \sigma T^{4}$
+  * なぜ温度の **4乗** なのか？
+* 黒体から現実へ — **放射率** と参照テープ法
+* 手元のサーモカメラから太陽・地球観測衛星まで
+
+</div>
+
+---
+
+<!-- ============================================ -->
+<!-- §1 見えない光のキャンバス                       -->
+<!-- ============================================ -->
+
+## §1. 温度と見えない光
+
+---
+
+### サーモグラフィーという技術
+
+<div class="container">
+<div class="col-left">
+
+<div class="simple-box">
+
+* 熱い場所は赤く、冷たい場所は青く
+* 工場の検査、感染症対策、防犯カメラ…
+* 真っ暗闇の中でも「見える」便利な技術
+
+</div>
+
+</div>
+<div class="col-right">
+
+<img src="assets/images/Thermal_image_-_hand_-_1.jpg">
+
+</div>
+</div>
+
+<br>
+
+<div class="highlight-box">
+
+なぜ、**触りもせず**に離れた場所の温度を測れる？
+
+</div>
+
+---
+
+### すべての物体は見えない光を放っている
+
+<div class="simple-box">
+
+* 👐わたしたちの体も、🪑部屋の家具も、🧊冷たい氷も
+* その光のエネルギーは **温度によって決まっている**
+* 温度が高い → 強く光る / 温度が低い → 弱く光る
+* サーモグラフィーは **見えない光を捉えて温度を読む**
+
+</div>
+
+---
+
+### 同じ法則で繋がる3つの世界
+
+<div class="container">
+
+<div class="col-box-left">
+
+#### 🌡️ 手元のサーモグラフィー
+発熱者を見分ける病院の入り口
+
+</div>
+
+<div class="col-box-right">
+
+#### ☀️ 太陽の表面温度
+触れられない星の温度を測る
+
+</div>
+
+</div>
+
+<br>
+
+<div class="container">
+<div class="col-box-left">
+
+#### 🛰️ 地球観測衛星
+宇宙から地表温度を見守る
+
+</div>
+<div class="col-box-right">
+
+#### 🔑 共通するもの
+**ステファン＝ボルツマンの法則**
+
+</div>
+</div>
+
+---
+
+<!-- ============================================ -->
+<!-- §2 熱放射の正体                                -->
+<!-- ============================================ -->
+
+## §2. 熱放射の正体
+
+---
+
+### 物質は原子の集まり
+
+<div class="simple-box">
+
+* 固体は原子・分子が **バネで結ばれた** ような状態
+* **温度が高い = 原子の振動が激しい**
+* 温度が下がると振動は弱まる
+
+</div>
+
+<div style="display:grid; grid-template-areas:'s'; justify-items:center;">
+<img src="assets/images/PhononLatticeVibration-600K.png" style="grid-area:s;" height="450pt">
+<img class="fragment" src="assets/images/PhononLatticeVibration-300K.png" style="grid-area:s;" height="450pt">
+<img class="fragment" src="assets/images/PhononLatticeVibration-0K.png" style="grid-area:s;" height="450pt">
+</div>
+
+
+---
+
+### なぜ振動が「光」になるのか？
+
+<div class="simple-box">
+
+* 原子は **＋の原子核** と **−の電子** からできている
+* 原子が振動すると ＋ と − の重心がずれる
+* お風呂で指を震わせると水面に波ができるように、**電荷を揺らすと電磁波が広がる**
+
+</div>
+
+
+<img src="assets/images/DipoleRadiation.png">
+
+
+---
+
+### 熱放射 — 熱を見る目の正体
+
+<div class="simple-box">
+
+* 熱によって原子が震え、電磁波が放射される現象 → **熱放射**
+* 物体は常に光っている (絶対零度でなければ)
+* わたしたちの身の回りの物体 
+  * 目には見えないが、赤外線を放ち続けている
+
+</div>
+
+<img src="assets/images/ThermalRadiation.png">
+
+<div class="caption">※ 厳密には絶対零度でも量子力学的な零点振動が残るが、熱放射はゼロになる</div>
+
+---
+
+<!-- ============================================ -->
+<!-- §3 ステファン＝ボルツマンの法則                 -->
+<!-- ============================================ -->
+
+## §3. ステファン＝ボルツマンの法則
+#### エネルギーは温度の4乗に比例する
+
+
+---
+
+### ステファン＝ボルツマンの法則
+
+<div class="simple-box">
+
+* **ヨーゼフ・ステファン** が実験で発見 (1879年)
+* 教え子 **ルートヴィヒ・ボルツマン** が理論的に導出
+* 黒体から放出される光のエネルギーは **絶対温度の4乗** に比例する
+
+</div>
+
+<br>
+
+<div class="formula-box">
+
+$$E = \sigma T^{4}$$
+
+$\sigma$ : ステファン＝ボルツマン定数
+
+</div>
+
+---
+
+### 4乗の驚き — Tが2倍でEは16倍
+
+<div class="simple-box">
+
+* 温度が **わずかに上がるだけ** で放出エネルギーは爆発的に増える
+* 温度差 → **拡大されて** エネルギー差として現れる
+
+</div>
+
+
+<img src="assets/images/StefanBoltzmannCurve.png" height="450pt">
+
+
+---
+
+### 「黒体」とは何か？
+
+<div class="simple-box">
+
+* 光のエネルギーを **すべて吸収** する理想的な物体
+* 吸収したエネルギーはすべて原子の振動に変わる
+* → 黒体から出る光は **純粋に熱放射だけ**
+
+</div>
+
+<div style="display:grid; grid-template-areas:'s'; justify-items:center;">
+<img src="assets/images/BlackbodyAbsorption-1.png" style="grid-area:s;" height="475pt">
+<img class="fragment" src="assets/images/BlackbodyAbsorption-2.png" style="grid-area:s;" height="475pt">
+<img class="fragment" src="assets/images/BlackbodyAbsorption-3.png" style="grid-area:s;" height="475pt">
+</div>
+
+---
+
+### なぜ「4乗」か
+
+<div class="simple-box">
+
+* 問い: ステファンが実験で見つけた4乗則を、理論から導けるか？
+* ボルツマンの大胆な発想 ——
+  **「光を気体のように扱えないだろうか？」**
+
+</div>
+
+<br>
+
+<div class="highlight-box">
+
+鍵は **圧力** — 光と気体を結ぶ橋
+
+</div>
+
+---
+
+### 光にも圧力がある
+
+<div class="container">
+<div class="col-left">
+
+<div class="simple-box">
+
+* **マクスウェル**: 光が当たった物体は**押される** (光圧)
+* 🤔「光に圧力があるなら、気体と同じように**膨張・圧縮**が考えられるのでは？」
+* **ボルツマン**: 密閉した箱の中の光を **「光の気体」** とみなした
+
+</div>
+
+</div>
+
+<div class="col-right">
+
+<div style="display:grid; grid-template-areas:'s'; justify-items:center;">
+<img src="assets/images/PhotonGas-300K.png" style="grid-area:s;" height="325pt">
+<img class="fragment" src="assets/images/PhotonGas-600K.png" style="grid-area:s;" height="325pt">
+<img class="fragment" src="assets/images/PhotonGas-1000K.png" style="grid-area:s;" height="325pt">
+</div>
+
+</div>
+</div>
+
+---
+
+### 熱力学第一法則と光の気体
+
+<div class="simple-box">
+
+* 熱力学第一法則を「光の気体」に適用 
+  * → 光の圧力・エネルギー・温度の関係式
+
+</div>
+
+<br>
+
+<div class="formula-box">
+
+$$dU = TdS - PdV$$
+
+$$\Rightarrow \left(\frac{\partial U}{\partial V}\right)_T = T \left(\frac{\partial S}{\partial V}\right)_T - P$$
+
+</div>
+
+---
+
+### マクスウェルの関係式
+
+
+<div class="simple-box">
+
+* ヘルムホルツ自由エネルギー $F = U - TS$ の全微分から
+
+</div>
+
+<br>
+
+<div class="formula-box">
+$$dF = -SdT - PdV$$ 
+$$\Rightarrow \left(\frac{\partial S}{\partial V}\right)_T = \left(\frac{\partial P}{\partial T}\right)_V$$
+
+</div>
+
+---
+
+### 熱力学的状態方程式
+
+<div class="simple-box">
+
+* ２つの式から **熱力学的状態方程式** が得られる
+
+</div>
+
+<br>
+
+<div class="formula-box">
+
+$$\left(\frac{\partial U}{\partial V}\right)_T = T \left(\frac{\partial P}{\partial T}\right)_V - P$$
+
+</div>
+
+<br>
+
+<div class="highlight-box">
+
+* 圧力 $P$ の温度依存性さえ分かれば、エネルギー $U$ の振る舞いが決まる
+
+</div>
+
+
+
+---
+
+### 光の圧力はエネルギー密度の 1/3
+
+<div class="simple-box">
+
+* 光は箱の中を **3次元すべての方向** に飛び回る
+* 圧力は全方向に等しく分配される
+  * → 1方向あたりに配分されるのは全体の1/3
+
+$$P = \frac{u}{3} \quad (u: \text{エネルギー密度})$$
+
+</div>
+
+---
+
+### 熱力学的状態方程式に代入
+
+<div class="simple-box">
+
+* $U = uV$ より $\left(\frac{\partial U}{\partial V}\right)_T = u$
+* $P = \dfrac{u}{3}$ より $\left(\frac{\partial P}{\partial T}\right)_V = \dfrac{1}{3}\dfrac{du}{dT}$
+
+</div>
+
+<br>
+
+<div class="formula-box">
+
+$$u = \frac{T}{3}\frac{du}{dT} - \frac{u}{3}$$
+
+</div>
+
+---
+
+### 変数分離と積分
+
+<div class="simple-box">
+
+* 変数分離形に整理して両辺を積分すると4乗則が得られる
+
+</div>
+
+<br>
+
+<div class="formula-box">
+
+$$\frac{du}{u} = 4 \frac{dT}{T}$$
+$$\Rightarrow \quad u = \sigma T^4$$
+
+</div>
+
+
+</div>
+
+---
+
+### 三つの物理の結晶
+
+<div class="highlight-box">
+
+**実験 (ステファン)** × **電磁気学 (マクスウェル)** × **熱力学 (ボルツマン)**
+
+これら3つが結びついて得られたのがステファン＝ボルツマンの法則
+
+</div>
+
+---
+
+### プランクへの扉
+
+<div class="simple-box">
+
+* この法則は「どの波長の光がどれだけ出ているか」は答えない
+* その問いに答えたのが **プランクの黒体放射理論**
+* プランク定数を使うと比例定数$\sigma$も**理論的に厳密な定数** として表せる
+
+</div>
+
+<img src="assets/images/PlanckSpectrum.png" height="350pt">
+
+---
+
+### ステファン＝ボルツマン定数 σ
+
+<div class="formula-box">
+
+$$\sigma = \frac{2\pi^{5} k_{B}^{4}}{15 h^{3} c^{2}} \approx 5.67 \times 10^{-8}\ (\mathrm{W\, m^{-2}\, K^{-4}})$$
+
+</div>
+
+<br>
+
+<div class="highlight-box">
+
+* ステファン=ボルツマン定数$\sigma$は発見当時は実験的に求める比例定数
+* しかし$\sigma$はボルツマン定数・プランク定数・光速から構成される普遍定数
+
+</div>
+
+---
+
+<!-- ============================================ -->
+<!-- §4 現実の壁 — 放射率                           -->
+<!-- ============================================ -->
+
+## §4. 実用化への壁 — 放射率
+
+---
+
+### 黒体は理想 — 現実の物体は？
+
+<div class="simple-box">
+
+* でも現実の物体は…
+  * 黒いテープ → ほぼ黒体
+  * **金属・鏡** → 光を反射してしまう
+* 「どのくらい効率よく光を吸収・放射できるか」 を表すのが
+  **放射率 $\varepsilon$**
+
+</div>
+
+<div class="col-right">
+
+<img src="assets/images/ReflectionAbsorptionTransmission.png" height="300pt">
+
+
+---
+
+### 放射率を考慮した式
+
+<div class="formula-box">
+
+$$E = \varepsilon \sigma\ T^{4} \qquad (0 \le \varepsilon \le 1)$$
+
+</div>
+
+<br>
+
+<div class="simple-box">
+
+* $\varepsilon = 1$ → **黒体** (光を完全吸収・完全放射)
+* $\varepsilon$ が小さいほど → 反射光が優位になる
+* 実際の温度測定では **物質固有の放射率** を掛けて補正する
+* 金属コップ($\varepsilon \approx 0.05$)は実際の中身より **冷たく** 見えたりする！
+
+</div>
+
+---
+
+### 参照テープ法 — アナログな知恵
+
+<div class="simple-box">
+
+1. 測りたい物体の表面に **放射率が既知の黒いテープ** を貼る ($\varepsilon \approx 0.95$)
+2. テープ部分で **正確な温度** を読み取る
+3. テープを貼っていない部分の表示温度と比較
+4. その材質の放射率を **逆算** できる
+
+</div>
+
+<br>
+
+<div class="highlight-box">
+
+* 機械なのにアナログな黒テープ
+* でも **物理の原理** に従ったこの手法が、サーモグラフィーの信頼性を支えている
+
+</div>
+
+---
+
+### サーモグラフィーが苦手な相手
+
+<div class="container">
+
+<div class="col-box-left">
+
+#### ✨ ピカピカの金属
+* 放射率が極端に低い
+* 周囲の赤外線を **鏡のように映す**
+* 対象自身の光か、反射光か区別できない
+
+</div>
+
+<div class="col-box-right">
+
+#### 🪟 ガラス
+* 可視光は通すが **赤外線は通さない**
+* 映るのは **ガラス表面の温度**
+* 中の人・物の温度ではない
+
+</div>
+
+</div>
+
+<br>
+
+<div class="highlight-box">
+
+弱点を知ることも、サーモグラフィーを **正しく使う** ために不可欠
+
+</div>
+
+---
+
+<!-- ============================================ -->
+<!-- §5 結び — 宇宙に繋がる熱の視点                  -->
+<!-- ============================================ -->
+
+## §5. 宇宙に繋がる熱の視点
+
+---
+
+### ステファンが測った太陽の温度
+
+<div class="simple-box">
+
+* **1879年**、ステファンは自らの法則から **太陽の表面温度** を推定
+* その値 **約 5700 K**
+* 現代の測定値 **約 5778 K** — 驚くほど正確！
+* 触れることもできない遙かな星の温度を、
+  地上の実験データと **一本の数式** だけで言い当てた
+
+</div>
+
+<br>
+
+<div class="highlight-box">
+
+この法則は今も、何光年も先の星の温度を推定する **基本の道具**
+
+</div>
+
+---
+
+### 宇宙から地球を見守る
+
+<div class="simple-box">
+
+* 気象衛星・地球観測衛星は、地表や海面から放射される **赤外線** を捉えて表面温度を測定
+* いわば **地球の周りを回る巨大なサーモグラフィー**
+* 天気予報・気候変動の監視・海面水温の把握
+
+</div>
+
+<img src="assets/images/Sentinel-3A_3B-620x349.png" height="300pt">
+<div class="caption">Credit: ESA/ATG medialab</div>
+
+---
+
+### 手元から宇宙まで
+
+<div class="container">
+
+<div class="col-box-left">
+
+#### 🌡️ 手元
+体温を測るカメラ
+
+</div>
+
+<div class="col-box-right">
+
+#### ☀️ 恒星
+太陽や遠い星の温度
+
+</div>
+
+</div>
+
+<br>
+
+<div class="container">
+<div class="col-box-left">
+
+#### 🛰️ 地球
+気象・気候観測衛星
+
+</div>
+<div class="col-box-right">
+
+#### 🔑 同じ法則
+$$E = \varepsilon \sigma T^{4}$$
+
+</div>
+</div>
+
+<br>
+
+<div class="highlight-box">
+
+* 19世紀の基礎的な発見が、現代の様々な分野で実用的に応用されている！
+
+</div>
+
+---
+
+### まとめ
+
+<div class="simple-box">
+
+1. すべての物体は見えない光 (**熱放射**) を放っている
+2. ステファン＝ボルツマンの法則: $E = \sigma T^{4}$
+3. 熱力学第一法則とマクスウェルの関係式から導かれる
+4. 現実の物体では **放射率** で補正 → 参照テープ法
+5. **サーモグラフィー・太陽・地球観測衛星** を繋ぐ一本の式
+
+</div>
+
+---
+
+### LT登壇者の募集
+
+<div class="simple-box">
+
+* 物理学集会ではLT登壇者を募集しています！
+  * どんなジャンルでもOK！
+* 興味のある方は物理学集会のDiscordサーバーまで！
+
+</div>
+
+<img src="assets/images/qrcode.png" width="200px">
+
+        </textarea>
+      </section>
+    </div>
+  </div>
+
+  <script src="node_modules/reveal.js/dist/reveal.js"></script>
+  <script src="node_modules/reveal.js/dist/plugin/notes.js"></script>
+  <script src="node_modules/reveal.js/dist/plugin/markdown.js"></script>
+  <script src="node_modules/reveal.js/dist/plugin/highlight.js"></script>
+  <script src="node_modules/reveal.js/dist/plugin/math.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: 'c/t',
+      katex: {
+        local: 'https://cdn.jsdelivr.net/npm/katex'
+      },
+      plugins: [RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.KaTeX]
+    });
+  </script>
+</body>
+
+</html>

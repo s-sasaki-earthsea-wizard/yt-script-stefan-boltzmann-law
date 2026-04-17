@@ -1,0 +1,10 @@
+{
+  "name": "slides-jp-stefan-boltzmann",
+  "private": true,
+  "scripts": {
+    "start": "npx live-server --port=8000 --open=index.html ."
+  },
+  "dependencies": {
+    "reveal.js": "^6.0.1"
+  }
+}
